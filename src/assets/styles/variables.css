@@ -1,0 +1,47 @@
+/* ===================================================
+   DESIGN TOKENS — edita aquí los colores globales
+   =================================================== */
+:root {
+  /* Colors */
+  --color-bg:           #0d0b1e;
+  --color-bg-secondary: #110e25;
+  --color-bg-card:      #141028;
+
+  --color-purple:       #7c3aed;
+  --color-purple-light: #a855f7;
+  --color-purple-dim:   rgba(124, 58, 237, 0.15);
+  --color-purple-glow:  rgba(124, 58, 237, 0.35);
+  --color-purple-border:rgba(124, 58, 237, 0.3);
+
+  --color-text:         #ffffff;
+  --color-text-muted:   #9ca3af;
+  --color-text-subtle:  #6b7280;
+
+  /* Typography */
+  --font-base: 'Inter', sans-serif;
+  --font-script: 'Dancing Script', cursive;
+
+  /* Spacing scale */
+  --space-xs:  0.5rem;
+  --space-sm:  1rem;
+  --space-md:  1.5rem;
+  --space-lg:  2.5rem;
+  --space-xl:  4rem;
+  --space-2xl: 7rem;
+
+  /* Border radius */
+  --radius-sm:   8px;
+  --radius-md:   12px;
+  --radius-lg:   16px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.6s ease;
+
+  /* Shadows */
+  --shadow-card:   0 20px 60px rgba(0, 0, 0, 0.4);
+  --shadow-purple: 0 20px 60px rgba(124, 58, 237, 0.2);
+  --shadow-glow:   0 0 60px rgba(147, 51, 234, 0.5);
+}
