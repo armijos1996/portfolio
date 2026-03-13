@@ -5,7 +5,7 @@ import { experiences } from '@/data/portfolio.js'
 <template>
   <section id="experience" class="section">
     <div class="container">
-      <h2 class="section-heading">Work Experience</h2>
+      <h2 class="section-heading">Experiencia Profesional</h2>
 
       <div class="exp__grid">
         <article
@@ -26,7 +26,7 @@ import { experiences } from '@/data/portfolio.js'
               > </li>
             </ul>
             
-            <a :href="exp.url" class="exp-card__link">LEARN MORE →</a>
+           <!--  <a :href="exp.url" class="exp-card__link">LEARN MORE →</a> -->
           </div>
         </article>
       </div>
@@ -130,14 +130,14 @@ import { experiences } from '@/data/portfolio.js'
   line-height: 1.7;
   margin-bottom: 1rem;
 }
-.exp-card__link {
+/* .exp-card__link {
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.05em;
   color: var(--color-text);
   transition: color var(--transition-fast);
 }
-.exp-card__link:hover { color: var(--color-purple-light); }
+.exp-card__link:hover { color: var(--color-purple-light); } */
 
 @media (max-width: 768px) {
   .exp__grid { grid-template-columns: 1fr; }

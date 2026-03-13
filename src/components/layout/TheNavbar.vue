@@ -15,9 +15,9 @@ const navLinks = [
   { label: 'Home',       href: '#hero'       },
   { label: 'About',      href: '#experience' },
   { label: 'Tech',       href: '#techstack'  },
-  { label: 'Proyectos',  href: '#projects'   },
-  { label: 'Reseñas',    href: '#reviews'    },
-  { label: 'Contacto',   href: '#contact'    },
+  { label: 'Projects',   href: '#projects'   },
+  { label: 'Testimonials',href: '#reviews'    },
+  { label: 'Contact',   href: '#contact'    },
 ]
 </script>
 

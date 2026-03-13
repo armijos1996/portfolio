@@ -1,8 +1,12 @@
 import { createApp } from 'vue'
 import App from './App.vue'
-
-// Global styles — order matters
+import { createI18n } from 'vue-i18n'
 import './assets/styles/variables.css'
 import './assets/styles/base.css'
 
-createApp(App).mount('#app')
+const i18n = createI18n({
+  legacy: false,
+  locale: 'es',
+})
+
+createApp(App).use(i18n).mount('#app')

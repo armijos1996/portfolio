@@ -13,8 +13,10 @@ export const profile = {
   company:     'Agrovision Corp',
   email:       'armijos_14_16@hotmail.com',
   yearsExp:    4,
-  avatarEmoji: '/avatar.jpeg',              // reemplaza por <img> si tienes foto
-  bio: `Ingeniero de Sistemas con más de 4 años de experiencia en el sector agroindustrial. He desarrollado más de 200 procesos ETL SAP, 5 sistemas web y dashboards BI que redujeron hasta en un 40% el tiempo de procesamiento de datos. Actualmente cursando una Maestría en Data Analytics e Inteligencia Artificial en ESAN.`,
+  avatarEmoji: '/avatar3.jpg',              // reemplaza por <img> si tienes foto
+  bio: `Ingeniero de Datos con más de 4 años de experiencia desarrollando pipelines ETL, sistemas web y soluciones de analítica para la toma de decisiones.
+He construido más de 200 procesos ETL, sistemas de analítica empresarial y dashboards que han reducido hasta 40% el tiempo de procesamiento de datos en entornos agroindustriales.
+Actualmente trabajo en Agrovisión desarrollando plataformas de datos y cursando una Maestría en Data Analytics e Inteligencia Artificial en ESAN.`,
   phrase: 'Porque un buen sistema no solo procesa datos, también impulsa resultados',
 }
 
@@ -27,10 +29,9 @@ export const socialLinks = [
 ]
 
 export const typewriterRoles = [
-  'Analista de BI',
-  'Desarrollador Backend',
-  'Desarrollador Fronted',
-  'Arquitecto ETL',
+  'Data Analyst / BI',
+  'Desarrollador Web',
+  'Data Engineer',
 ]
 
 export const experiences = [
@@ -39,7 +40,7 @@ export const experiences = [
     icon: '🗄️',
     title: 'Ingenierío de Datos',
     company: 'Agrovisión Perú S.A.',
-    period: 'Ago 2024 – Presente | Olmos, Perú',
+    period: 'Agosto 2024 – Presente',
     bullets: [
       'Diseño y desarrollo procesos ETL integrando datos desde SAP, SQL Server y PostgreSQL mediante Python',
       'Desarrollo de sistemas web para analítica y automatización de procesos usando Django y Vue',
@@ -53,12 +54,11 @@ export const experiences = [
     icon: '📊',
     title: 'Analista BI',
     company: 'Agrovisión Perú S.A',
-    period: '2021 – 2024',
+    period: 'Agosto 2021 – Julio 2024',
     bullets: [
       'Desarrollo de dashboards estratégicos en Power BI para áreas de cosecha, packing, finanzas y planificación.',
       'Implementación de KPIs operativos y estratégicos que optimizaron el acceso a la información y la toma de decisiones.',
-      'Optimización de bases de datos con más de 250 funciones y vistas en PostgreSQL para análisis de alto rendimiento.',
-      'Desarrollo de reportes web en tiempo real para el monitoreo del proceso productivo.'
+      'Desarrollo de 21 reportes web en tiempo real para el monitoreo del proceso productivo.'
     ],
     url: '#',
   },
@@ -67,11 +67,10 @@ export const experiences = [
     icon: '💻',
     title: 'Auxiliar de Cosecha',
     company: 'Agrovisión Perú S.A.',
-    period: '2020 – 2021',
+    period: 'Setiembre 2020 – Febrero 2021',
     bullets: [
       'Monitoreo de datos de más de 1,000 hectáreas de cultivo y hasta 14,000 colaboradores en temporada',
       'Desarrollo de indicadores de productividad y rendimiento en Power BI',
-      'Optimización de bases de datos con más de 250 funciones y vistas en PostgreSQL para análisis de alto rendimiento.',
       'Participación en el desarrollo del sistema Harvest para planificación de precosecha mediante análisis geoespacial.s'
     ],
     url: '#',
@@ -156,15 +155,33 @@ export const projects = [
 export const reviews = [
   {
     id: 1,
+    name: 'Luis Hilario Contreras',
+    role: 'Superintendente de analítica de datos',
+    company: 'Agrovisión Perú S.A.',
+    avatar: '/Hilario.jpeg',
+    rating: 4,
+    text: 'Wilson es un profesional en constante crecimiento, que demuestra un excelente desempeño en las responsabilidades que se le asignan. Destaca por su compromiso, responsabilidad y dedicación para cumplir con éxito cada actividad encomendada',
+  },
+  {
+    id: 2,
     name: 'Ronal Edgar Neciosup Olivares',
     role: 'Coordinador BI',
     company: 'Agrovisión Perú S.A.',
-    avatar: '/Ronal.jpeg',  // ← guarda fotos en /public/reviews/
+    avatar: '/Ronal.jpeg',
     rating: 5,
     text: 'Profesional orientado a resultados, con una actitud colaborativa y proactiva. Destaca por su alto nivel técnico como desarrollador y su enfoque detallista como analista de datos, aportando soluciones y valor constante al equipo.',
   },
   {
-    id: 2,
+    id: 3,
+    name: 'Hernan Machaca Chuquimamani',
+    role: 'Jefe de control presupuestal',
+    company: 'Agrovisión Perú S.A.',
+    avatar: '/Hernan.jpeg',
+    rating: 5,
+    text: 'Es un profesional con gran capacidad técnica y enfoque en la mejora continua. Destaca por su habilidad para resolver problemas, comunicar ideas con claridad y aportar soluciones efectivas en entornos tecnológicos en constante evolución.',
+  },
+  {
+    id: 4,
     name: 'Cynthia Marin Quiroz ',
     role: 'Analista de datos',
     company: 'Grupo Rocio',
@@ -173,21 +190,12 @@ export const reviews = [
     text: 'Es muy dedicado y siempre da el 100% de sí mismo. Es un gran profesional y siempre dispuesto a ayudar ',
   },
   {
-    id: 3,
+    id: 5,
     name: 'Julissa Nayely Balcazar Coba',
-    role: 'Analista de Datos',
+    role: 'Asistente BI',
     company: 'Agrovisión Perú S.A.',
     avatar: '/Julissa.jpeg',
     rating: 5,
     text: 'Es un profesional comprometido y responsable, destaca por su capacidad para comunicar temas técnicos de forma clara, facilitando la colaboración entre equipos técnicos (Desarrolladores BI) y de negocio (Jefaturas).',
-  },
-  {
-    id: 4,
-    name: 'Ana Flores',
-    role: 'Product Manager',
-    company: 'Startup Tech',
-    avatar: '/reviews/ana.jpg',
-    rating: 4,
-    text: 'Wilson entregó el dashboard de BI exactamente como lo necesitábamos. Puntual, comunicativo y con gran atención al detalle. Sin duda volvería a trabajar con él.',
-  },
+  }
 ]
